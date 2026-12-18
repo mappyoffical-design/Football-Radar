@@ -1,0 +1,46 @@
+{
+  "timezone": "Europe/Belgrade",
+  "min_score": 70,
+  "max_matches_per_day": 8,
+  "include_in_progress": false,
+  "username": "Football Radar",
+  "competition_weights": {
+    "CL": 25, "PL": 25, "PD": 24, "SA": 23, "BL1": 23, "FL1": 21, "PPL": 18, "DED": 18, "ELC": 15,
+    "BSA": 18, "WC": 25, "EC": 24,
+    "EL": 22, "ECL": 19, "FA": 19, "FAC": 19, "CDR": 20, "DFB": 19
+  },
+  "league_strength": {
+    "PL": 88, "PD": 85, "SA": 83, "BL1": 83, "FL1": 77, "PPL": 72, "DED": 72, "ELC": 62, "BSA": 73
+  },
+  "club_groups": {
+    "98": ["Real Madrid", "Barcelona", "FC Barcelona", "Manchester City", "Liverpool", "Bayern München", "Bayern Munich", "Paris Saint-Germain", "PSG", "Arsenal", "Inter", "Inter Milan", "Internazionale Milano", "FC Internazionale Milano"],
+    "88": ["Manchester United", "Chelsea", "Atlético de Madrid", "Atletico Madrid", "Borussia Dortmund", "Juventus", "AC Milan", "Napoli", "Bayer Leverkusen", "Tottenham Hotspur", "Tottenham", "Newcastle United", "RB Leipzig", "Benfica", "Sporting CP", "Sporting", "Porto", "FC Porto", "Roma", "Atalanta", "Ajax", "PSV", "Feyenoord", "Monaco", "Marseille", "Flamengo", "Palmeiras", "Botafogo", "Argentina", "Brazil", "France", "Spain", "Germany", "England", "Portugal"],
+    "80": ["Aston Villa", "Brighton", "West Ham United", "West Ham", "Everton", "Athletic Club", "Athletic Bilbao", "Real Sociedad", "Villarreal", "Sevilla", "Real Betis", "Lazio", "Fiorentina", "Bologna", "Eintracht Frankfurt", "VfB Stuttgart", "Lille", "Lyon", "Lens", "Nice", "Braga", "Corinthians", "São Paulo", "Santos", "Fluminense", "Cruzeiro", "Grêmio", "Gremio", "Internacional", "Netherlands", "Italy", "Belgium", "Croatia", "Uruguay", "Colombia", "Morocco"]
+  },
+  "rivalries": [
+    ["Real Madrid", "Barcelona"], ["Real Madrid", "Atlético de Madrid"],
+    ["Manchester City", "Manchester United"], ["Liverpool", "Manchester United"],
+    ["Liverpool", "Everton"], ["Arsenal", "Tottenham Hotspur"], ["Arsenal", "Chelsea"],
+    ["Chelsea", "Tottenham Hotspur"], ["Newcastle United", "Sunderland"],
+    ["Inter", "AC Milan"], ["Inter", "Juventus"], ["Roma", "Lazio"],
+    ["Juventus", "Napoli"], ["Bayern München", "Borussia Dortmund"], ["Borussia Dortmund", "Schalke 04"],
+    ["Paris Saint-Germain", "Marseille"], ["Lyon", "Saint-Étienne"], ["Benfica", "Sporting CP"],
+    ["Benfica", "FC Porto"], ["Sporting CP", "FC Porto"], ["Ajax", "Feyenoord"], ["Ajax", "PSV"],
+    ["Sevilla", "Real Betis"], ["Athletic Club", "Real Sociedad"], ["Flamengo", "Fluminense"],
+    ["Corinthians", "Palmeiras"], ["Grêmio", "Internacional"], ["Argentina", "Brazil"],
+    ["England", "Germany"], ["France", "Germany"], ["Spain", "Portugal"]
+  ],
+  "aliases": {
+    "FC Barcelona": "Barcelona", "FC Internazionale Milano": "Inter", "Internazionale Milano": "Inter", "Inter Milan": "Inter",
+    "FC Bayern München": "Bayern München", "Bayern Munich": "Bayern München", "Bayern": "Bayern München",
+    "Club Atlético de Madrid": "Atlético de Madrid", "Atletico Madrid": "Atlético de Madrid",
+    "Paris SG": "Paris Saint-Germain", "PSG": "Paris Saint-Germain",
+    "Tottenham": "Tottenham Hotspur", "Spurs": "Tottenham Hotspur",
+    "Manchester Utd": "Manchester United", "Man United": "Manchester United", "Man City": "Manchester City",
+    "Milan": "AC Milan", "AS Roma": "Roma", "SSC Napoli": "Napoli", "Porto": "FC Porto",
+    "Sporting Clube de Portugal": "Sporting CP", "Sporting": "Sporting CP",
+    "SL Benfica": "Benfica", "Olympique de Marseille": "Marseille", "Olympique Lyonnais": "Lyon",
+    "Athletic Bilbao": "Athletic Club", "AFC Ajax": "Ajax", "PSV Eindhoven": "PSV",
+    "Grêmio FBPA": "Grêmio", "Gremio": "Grêmio", "SC Internacional": "Internacional"
+  }
+}
